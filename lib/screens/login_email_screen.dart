@@ -8,7 +8,6 @@ import 'package:mset_application_app/utils/shared_perfs_util.dart';
 import 'package:mset_application_app/utils/validator_utils.dart';
 import 'package:mset_application_app/widgets/get_textformfield_widget.dart';
 
-import 'package:mset_application_app/resources/assets_manager.dart';
 import 'package:mset_application_app/resources/color_manager.dart';
 import 'package:mset_application_app/resources/strings_manager.dart';
 import 'package:mset_application_app/resources/styles_manager.dart';
